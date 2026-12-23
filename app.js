@@ -58,4 +58,4 @@ function sett(){const ad=role==='admin';$('#m').innerHTML=`<form class="card" id
  document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>act(sb.rpc('remove_staff',{uid:b.dataset.r})));
  const dump=(n,l)=>l.length?csv(n,[Object.keys(l[0]),...l.map(Object.values)]):alert('No data');
  $('#bc').onclick=()=>dump('customers',D.customers);$('#be').onclick=()=>dump('entries',D.entries)}
-start();
+
