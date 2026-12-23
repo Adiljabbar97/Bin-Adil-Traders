@@ -1,2 +1,1 @@
-// Supabase > Project Settings > API se copy karein (anon / publishable key, service_role KABHI NAHI)
-window.CFG={url:"https://YOUR-PROJECT.supabase.co",key:"YOUR-ANON-KEY"};
+window.CFG={url:"https://mwsxazkwsnwvzksorirz.supabase.co",key:"sb_publishable_VOCpe49Kq4GvyH7_H5kk-A_b7Ioq8hB"};
